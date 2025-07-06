@@ -613,7 +613,9 @@ https://api.asailor.org/sub
 
 ### 5.3. 切换策略组 
 
-在 OpenClash 的运行状态页面中，点击 Dashboard 控制面板按钮启动控制面板。  
+在 OpenClash 的运行状态页面中，点击控制面板按钮启动控制面板。  
+
+OpenClash 内置了多款控制面板，建议根据自己的使用习惯进行选择，新手可以先使用 Dashboard。  
 
 ![](doc/openclash/pics/db1.png)  
 
