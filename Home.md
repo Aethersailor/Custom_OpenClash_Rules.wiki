@@ -22,4 +22,4 @@ QNMD 旁路由！
 6. [一些零碎的教程](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E4%B8%80%E4%BA%9B%E9%9B%B6%E7%A2%8E%E7%9A%84%E6%95%99%E7%A8%8B)  
 想到什么写什么…
 
-![Visitor Count](https://api.visitorbadge.io/api/combined?path=Aethersailor/Custom_OpenClash_Rules/wiki&type=pageview&countColor=%236c757d)
+![Visitor Count](https://api.visitorbadge.io/api/combined?path=Aethersailor/Custom_OpenClash_Rules/wiki&countColor=%236c757d)
