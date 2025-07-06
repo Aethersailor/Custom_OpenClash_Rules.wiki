@@ -388,28 +388,33 @@ PS：本项目维护者日常使用的是 dev 版本的 OpenClash 和 Meta 内�
 
 然后根据以下三种情况，选择你对应的使用环境进行设置：  
 
-* `主路由拨号 + 使用运营商 DNS`  
-
-启用`“追加上游 DNS”`，并禁用下方 `NameServer`、`Fallback` 两个个服务器分组的所有服务器。  
-
-`“追加上游 DNS”`会将你的 WAN 口取得的 IPv4 DNS、IPv6 DNS 以及 PPPoE 网关均追加为 NameServer，省去了自己手动配置的麻烦。  
+* 主路由拨号 + 使用运营商 DNS 
+```
+1. 启用 “追加上游 DNS”
+2. 禁用下方 NameServer 组的所有服务器
+3. 禁用下方 Fallback 组的所有服务器
+```
+`追加上游 DNS`会将你的 WAN 口取得的 IPv4 DNS、IPv6 DNS 以及 PPPoE 网关均追加为 NameServer，省去了自己手动配置的麻烦。  
 
 * 使用 `SmartDNS` 之类的 DNS 插件或其他公共 DNS 服务器（不区分主路由/旁路由）  
-
-禁用`“追加上游 DNS”`，启用 `NameServer` 中第一个服务器，并将地址修改为`SmartDNS`的`地址`，以及`端口`（例如 127.0.0.1:6053）。同时，禁用 `Fallback` 下的所有服务器。  
-
+```
+1. 禁用 “追加上游 DNS”
+2. 启用 NameServer 组中的第一个服务器，并将地址修改为`SmartDNS`的`地址端口（例如 127.0.0.1:6053）
+3. 禁用 Fallback 组下的所有服务器  
+```
 SmartDNS 自身的设置中，务必关闭 DNS 劫持，且只需要保留第一服务器组，并且只能添加国内 DNS。  
 
-若要使用其他公共 DNS 服务器，在 `NameServer` 中填入对应的服务器信息并启用即可。  
+若要使用其他公共 DNS 服务器，在 `NameServer` 中填入或选择预置的服务器信息并启用即可。  
 
 * “旁路由”用户  
-  
-禁用`“追加上游 DNS”`，在 `NameServer` 中保留第一个服务器，并将地址修改为你的运营商 DNS 地址或其他你要使用的 DNS。同时，禁用 `Fallback` 下的所有服务器。  
-
+```  
+1. 禁用 “追加上游 DNS”
+2. 启用 NameServer 组中的服务器，并将地址修改为你的运营商 DNS 地址或其他你要使用的 DNS。
+3. 禁用 Fallback 组下的所有服务器。  
+```
 若使用了 SmartDNS，参考上一条 SmartDNS 的设置。  
 
-
-注意`追加上游 DNS` 和下方的 `NameServer` 只需要`二选一`即可。OpenWrt 是主路由的情况下，此处设置按照图中进行设置。  
+注意`追加上游 DNS` 和下方的 `NameServer` 只需要`二选一`即可。OpenWrt 是主路由的情况下，建议此处设置按照图中进行设置。  
 
 `追加上游 DNS`的作用：将你的 WAN 口取得的运营商通告的 IPv4 DNS 和 IPv6 DNS 以及 PPPoE 网关自动设置为设置为`NameServer`  
 
@@ -417,13 +422,23 @@ SmartDNS 自身的设置中，务必关闭 DNS 劫持，且只需要保留第一
 
 ![](doc/openclash/pics/7.png)  
 
-注意在本方案中，NameServer 只用做 OpenClash 的规则判断以及所有的直连域名解析，且本方案中 OpenClash 配置了绕过大陆功能，所以此处填入多个服务器并没有任何意义，更不要自作聪明的填写国外 DNS 服务器。  
-
-**再一次强烈建议此处全部禁用服务器，配合上面一页设置的“追加上游 DNS”来使用运营商 DNS 从而提高解析速度！（仅限 OpenWrt 是主路由的情况下）**  
+在本方案中，NameServer 仅负责以下域名的 DNS 解析：
+```
+1. 绕过内核的大陆域名
+2. 进入内核，但根据规则进行直连的域名
+```
+所以，在 Nameserver 中填入多个服务器并没有意义，更不要自作聪明的填写国外 DNS 服务器。  
+如果有洁癖不愿意使用运营商 DNS ，可以使用阿里/DNSPOD 等第三方国内 DOH 服务器。  
 
 为什么要取消 Fallback 服务器？  
+```
+在 Fake-IP 模式下，如果取消了 Fallback 服务器，OpenClash 会把域名解析请求传递到节点服务器上进行解析。
+对于海外访问来说，这是取得最科学的解析结果的最佳办法。  
+```
 
-在 Fake-IP 模式下，如果取消了 Fallback 服务器，OpenClash 会把域名发送到远端的机场服务器上进行解析，只有这样才会根据不同区域的节点取得理论上的最佳解析结果。  
+如果你的节点不能正常解析 DNS 请求，请启用 Fallback 服务器，一般选择 Google/Cloudflare 的 DOH 服务器即可，同时建议在本页面弃用`遵循规则`功能。  
+
+如果你使用了域名类的 DOH 服务器（例如 https://dns.alidns.com/dns-query），则需要启用 Default-Nameserver 服务器。  
 
 设置完成后，点击页面下方的“保存配置”按钮  
 
