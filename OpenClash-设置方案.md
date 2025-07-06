@@ -438,7 +438,7 @@ SmartDNS 自身的设置中，务必关闭 DNS 劫持，且只需要保留第一
 
 如果你的节点不能正常解析 DNS 请求，请启用 Fallback 服务器，一般选择 Google/Cloudflare 的 DOH 服务器即可，同时建议在本页面弃用`遵循规则`功能。  
 
-如果你使用了域名类的 DOH 服务器（例如 https://dns.alidns.com/dns-query），则需要启用 Default-Nameserver 服务器。  
+如果你使用了域名类的 DOH 服务器（例如 https://dns.alidns.com/dns-query ），则需要启用 Default-Nameserver 服务器。  
 
 设置完成后，点击页面下方的“保存配置”按钮  
 
