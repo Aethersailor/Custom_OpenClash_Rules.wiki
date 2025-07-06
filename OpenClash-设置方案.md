@@ -700,5 +700,3 @@ https://ipleak.net/
 **请尊重开源社区的基本守则！**  
 
 **感谢合作！**
- 
-![Visitor Count](https://api.visitorbadge.io/api/combined?path=Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-设置方案&countColor=%236c757d)
