@@ -368,8 +368,6 @@ OpenClash 一些兜底的分流名单，必须保持更新。按照图中设置�
 
 2024年12月18日：目前 `master` 版本和 `dev` 版本没有太大区别，追求稳定的话建议使用 `master` 版本  
 
-**图片未更新，当前版本的 OpenClash 中下图中的界面将只显示 Meta 更新选项，这是正常的，因为另外两个内核早已停止更新（删库跑路）**   
-
 ![](doc/openclash/pics/core.png)  
 
 PS：本项目维护者日常使用的是 dev 版本的 OpenClash 和 Meta 内核  
