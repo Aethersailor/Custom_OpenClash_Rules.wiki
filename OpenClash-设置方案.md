@@ -713,3 +713,4 @@ Youtube 已经有上不止一个 UP 主搬运了本方案内容，当然肯定�
 
 **感谢合作！**
  
+![Page Views](https://api.visitorbadge.io/api/combined?path=Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-设置方案&countColor=%23263759) 
