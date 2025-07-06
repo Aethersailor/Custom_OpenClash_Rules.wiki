@@ -713,4 +713,4 @@ Youtube 已经有上不止一个 UP 主搬运了本方案内容，当然肯定�
 
 **感谢合作！**
  
-![Visitor Count](https://api.visitorbadge.io/api/combined?path=Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-设置方案&type="访问量"&countColor=%236c757d)
+![Visitor Count](https://api.visitorbadge.io/api/combined?path=Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-设置方案&countColor=%236c757d)
