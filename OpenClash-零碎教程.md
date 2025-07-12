@@ -25,6 +25,9 @@ OpenClash 即会更新为 Smart 内核。
 ```
 https://api.asailor.org/sub
 ```
+不想使用公共订阅转换后端的，可以选择自己搭建。 
+[Aethersailor/subconverter](https://github.com/Aethersailor/subconverter)  
+由本人维护的订阅转换后端已支持 Smart 内核相关参数。具体搭建流程此处不赘述。  
 
 ### 1.1.3. 切换 Smart 内核专用模板  
 
