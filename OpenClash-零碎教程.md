@@ -16,13 +16,16 @@ Smart 内核是 OpenClash 作者 vernesong 推出的魔改版内核，支持 Sma
 
 ![](doc/openclash/pics/smart-core-update.png)
 
-OpenClash 即会更新为 Smart 内核。
+OpenClash 即会更新为 Smart 内核。 
 
-### 1.1.2. 切换支持 Smart 策略组的订阅转换后端服务
+更新好内核后，根据你使用的订阅转换后端的情况，以下实现方法`二选一`
 
-如果你使用了本项目的后端，则原生支持 Smart 模板的功能，只需使用后端 + Smart 模板即可实现 Smart 功能。。
+### 1.1.2. 使用了支持 Smart 功能的订阅转换后端
 
-（若使用不支持 Smart 后端的，请跳转下方[] #12-不支持-smart-的订阅转换后端实现-smart-功能）
+如果你使用了本项目的订阅转换后端，则原生支持 Smart 模板的功能，只需使用后端 + Smart 模板即可实现 Smart 功能。。
+
+（若使用不支持 Smart 功能的后端，请跳转下方[使用了不支持 Smart 功能的订阅转换后端](##113-使用了不支持-Smart-功能的订阅转换后端)）
+
 本项目订阅转换后端服务已完整支持 Smart 内核的相关策略组参数。
 
 ```
@@ -32,7 +35,7 @@ https://api.asailor.org/sub
 [Aethersailor/subconverter](https://github.com/Aethersailor/subconverter)  
 由本人维护的订阅转换后端已支持 Smart 内核相关参数。具体搭建流程此处不赘述。  
 
-### 1.1.3. 切换 Smart 内核专用模板  
+使用支持 Smart 功能的后端后，需切换 Smart 内核专用模板  
 
 可以选择使用本项目的 Smart 内核专用模板，每个模板均有一个对应的 Smart 内核专用版本。  
 
@@ -59,7 +62,7 @@ strategy = sticky-sessions // 默认策略 sticky-sessions
 本项目订阅后端服务依然支持简写的自定义模板地址，也就是仅填写文件名
 
 
-## 1.1.4. 不支持 Smart 的订阅转换后端实现 Smart 功能
+## 1.1.3. 使用了不支持 Smart 功能的订阅转换后端
 
 如果你使用了不支持 Smart 功能的订阅转换后端，你需要使用以下方法实现 Smart 功能。  
 
@@ -102,7 +105,7 @@ collectdata = false // 默认关闭数据收集
 strategy = sticky-sessions // 默认策略 sticky-sessions
 ```
 
-### 1.1.5. 检查是否生效  
+### 1.1.4. 检查是否生效  
 
 使用以上任意方式启用 Smart 功能后，在主界面启动任意 dashboard，观察策略组是否为 Smart。  
 
