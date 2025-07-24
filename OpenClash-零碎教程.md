@@ -20,6 +20,9 @@ OpenClash 即会更新为 Smart 内核。
 
 ### 1.1.2. 切换支持 Smart 策略组的订阅转换后端服务
 
+如果你使用了本项目的后端，则原生支持 Smart 模板的功能，只需使用后端 + Smart 模板即可实现 Smart 功能。。
+
+（若使用不支持 Smart 后端的，请跳转下方[] #12-不支持-smart-的订阅转换后端实现-smart-功能）
 本项目订阅转换后端服务已完整支持 Smart 内核的相关策略组参数。
 
 ```
@@ -55,13 +58,8 @@ strategy = sticky-sessions // 默认策略 sticky-sessions
 ```
 本项目订阅后端服务依然支持简写的自定义模板地址，也就是仅填写文件名
 
-### 1.1.4. 检查是否生效  
 
-启动任意 dashboard，观察策略组是否为 Smart。  
-
-![](doc/openclash/pics/smart-dashboard.png)  
-
-## 1.2. 不支持 Smart 的订阅转换后端实现 Smart 功能
+## 1.1.4. 不支持 Smart 的订阅转换后端实现 Smart 功能
 
 如果你使用了不支持 Smart 功能的订阅转换后端，你需要使用以下方法实现 Smart 功能。  
 
@@ -95,6 +93,7 @@ File.open('$CONFIG_FILE','w'){|f| YAML.dump(v, f)}
 然后重新更新订阅即可。
 
 ![](https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/doc/openclash/pics/smart-core.png)
+ 
 
 以上代码默认参数如下：
 ```
@@ -102,6 +101,12 @@ uselightgbm = true // 默认使用内核作者提供的大模型
 collectdata = false // 默认关闭数据收集
 strategy = sticky-sessions // 默认策略 sticky-sessions
 ```
+
+### 1.1.5. 检查是否生效  
+
+使用以上任意方式启用 Smart 功能后，在主界面启动任意 dashboard，观察策略组是否为 Smart。  
+
+![](doc/openclash/pics/smart-dashboard.png)
 
 Smart 策略组的最佳使用方式是每个策略组均使用相同地区的节点。因此，建议尽量避免使用“自动智能/自动选择”策略组，使用该策略组会造成 IP 乱跳地区的情况。  
 
