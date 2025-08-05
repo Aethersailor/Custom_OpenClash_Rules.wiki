@@ -422,7 +422,7 @@ OpenClash 绕过中国大陆功能使用的 IP 分流名单，必须保持更新
 
 喜欢追新可以选择 `dev` 版本，更新频率比较高，当然这样也要接受频繁升级以及偶发的 bug。就项目维护者的经验看来，dev 版本极少出现 bug。 
 ```
-2025.6.6：目前 dev 版本已经上线 Smart 设置功能，如需使用 Smart，建议优先使用 dev 版本
+2025.8.6：目前 OpenClash dev 版本已经上线 Smart 设置功能，如需使用 Smart，建议优先使用 dev 版本
 ```
 ![](doc/openclash/pics/core.png)  
 
