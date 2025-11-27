@@ -135,7 +135,7 @@ MosDNS、SmartDNS、AdGuardHome 本身都是非常优秀的工具，但是有些
 结论：负优化  
 MosDNS 基于 GeoSite/GeoIP 分流，Clash 内核的 DNS 模块本身已经具备类似的功能，徒增性能开销  
 
-2. AdGuard Home -> OpenClash
+2. AdGuard Home -> OpenClash  
 结论：适合有需要的人  
 这种设置适合需要加载大量 DNS 去广告规则以及监控和记录内网 DNS 请求的用户  
 
