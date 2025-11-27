@@ -154,7 +154,7 @@ DNS 查询请求变成由路由本机直接发出，对于国内访问无影响�
 
 虽然 SmartDNS 可以设置由隧道走节点发出 DNS 解析请求，但网上100%的教程都没教用户设置这一步，最后导致的就是负优化  
 
-6. OpenClash ->  AdGuardHome
+6. OpenClash ->  AdGuardHome  
 结论：脑残设置  
 拦截 DNS 请求的功能，放在越靠前的位置，性能开销越小  
 油管上甚至还有教程教小白在 OpenWrt 里安装 Docker 再安装俩 AdGuardHome，一个服务 Nameserver 一个服务 Fallback
