@@ -222,7 +222,7 @@ https://github.com/Aethersailor/Custom_OpenClash_Rules/tree/main/cfg/yaml
 结合本设置方案，效果等同于订阅转换部署。配置文件已经包含完整注释，方便新手学习。  
 
 另外推荐参考 mihomo 官方的配置完整示例：  
-https://github.com/MetaCubeX/mihomo/blob/Meta/docs/config.yaml
+https://github.com/MetaCubeX/mihomo/blob/Meta/docs/config.yaml  
 以及 mihomo 官方文档：  
 https://wiki.metacubex.one/config/  
 
