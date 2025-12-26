@@ -88,9 +88,11 @@ WAN > 高级设置 > IPv6 分配长度
 ```
 在 `OpenWrt > 网络 > 接口`界面，新建一个接口，并命名为 `WAN6`  
 
-按照图中内容对 `WAN6` 接口进行配置  
+按照图中内容对 `WAN6` 接口的`常规设置`进行配置  
 
 ![](doc/ipv6/openwrt/pics/wan6-1.png)  
+
+按照图中内容对 `WAN6` 接口的`高级设置`进行配置 
 
 ![](doc/ipv6/openwrt/pics/wan6-2.png)  
 
