@@ -582,7 +582,7 @@ OpenClash 在更新订阅的过程中会短暂重启，所以建议设置在不�
 <!-- -->
 
 > [!NOTE]
-> `订阅转换服务地址`中的 `api.asailor.org` 是本项目部署的增强型公共后端.：
+> `订阅转换服务地址`中的 `api.asailor.org` 是本项目部署的增强型公共后端。
 
 如果你的`订阅转换服务地址`下拉列表中没有本项目的后端，说明你当前使用的并非最新版 dev 版本的 OpenClash，你可以手动填写后端地址：
 
@@ -652,10 +652,6 @@ https://api.asailor.org/sub
 > **注意！必须使用本项目的订阅转换模板才能实现免套娃无 DNS 泄漏！**
 
 最后点击下方的 `“保存配置”` 返回到配置订阅页面，此时整个设置工作已完成。
-
-有隐私需求的用户，可以使用 Cloudflare 搭建后端反代服务。
-
-使用 **ImmortalWrt** 固件的用户，可以参考以下教程在 ImmortalWrt 中搭建本地订阅转换服务：[ImmortalWrt 下搭建订阅转换后端服务](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E4%B8%80%E4%BA%9B%E9%9B%B6%E7%A2%8E%E7%9A%84%E6%95%99%E7%A8%8B#11-immortalwrt-%E4%B8%8B%E6%90%AD%E5%BB%BA%E8%AE%A2%E9%98%85%E8%BD%AC%E6%8D%A2%E5%90%8E%E7%AB%AF%E6%9C%8D%E5%8A%A1)
 
 ---
 
