@@ -412,7 +412,7 @@ clientservices.googleapis.com
 >
 > 实际上各个数据库源并非每日更新，只有在检测到更新并成功更新后 OpenClash 才会重启。
 
-设置完后点击页面下方的 `“保存设置”`，然后顺手把三个 `“检查并更新”` 按钮都点一遍。在 OpenClash 的 `“运行日志”` 页面可以查看更新结果，此操作可以顺带验证你的 OpenWrt 是否能顺利访问 GitHub 或者你在之前设置的 CDN 比如 testingcf.jsdelivr.net。
+设置完后点击页面下方的 `“保存设置”`，然后顺手把四个 `“检查并更新”` 按钮都点一遍。在 OpenClash 的 `“运行日志”` 页面可以查看更新结果，此操作可以顺带验证你的 OpenWrt 是否能顺利访问 GitHub 或者你在之前设置的 CDN 比如 testingcf.jsdelivr.net。
 
 ![GEO 数据库订阅](doc/openclash/pics/5.png)
 
