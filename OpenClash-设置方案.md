@@ -95,7 +95,7 @@
 
 在确保你的宽带运营商提供了 IPv6 服务，且节点支持 IPv6 出站的情况下，搭配本项目另一个方案实现 OpenClash 和 IPv6 的完美兼容：
 
-🔗 [OpenWrt IPv6 设置方案](2.OpenWrt-IPv6-设置方案.md)
+🔗 [OpenWrt IPv6 设置方案](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenWrt-IPv6-设置方案)
 
 不清楚自己的节点是否支持 IPv6 的话，可以向机场客服发工单来确定，或者按照方案内容进行设置后测试节点如果不具备 IPv6 出站能力再关闭 OpenClash 的 IPv6 功能。
 
@@ -377,7 +377,7 @@ clientservices.googleapis.com
 
 > 如果你打算启用 IPv6 功能，并且你的节点支持 IPv6 出站，则按照本项目的方案中的 IPv6 设置方案完成 OpenWrt 的 IPv6 设置后，再设置此页面即可。
 
-* **教程**：[OpenWrt IPv6 设置方案](2.OpenWrt-IPv6-设置方案.md)
+* **教程**：[OpenWrt IPv6 设置方案](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenWrt-IPv6-设置方案)
 
 维护者保证设置后 OpenClash 和 IPv6 功能完美兼容。
 
