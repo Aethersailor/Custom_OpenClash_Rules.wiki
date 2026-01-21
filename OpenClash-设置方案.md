@@ -210,14 +210,14 @@ uci 一键设置脚本可以实现一键应用本方案的设置内容至 OpenCl
 
 **特别是油管上的各种 Up 主的 yaml，除了个别头部 UP 主的配置文件尚可，其他的简直惨不忍睹。**  
 
-非要自己折腾 yaml 的，提供本项目相关的 yaml 文件共自行研究：
-<https://github.com/Aethersailor/Custom_OpenClash_Rules/tree/main/cfg/yaml>
-结合本设置方案，效果等同于订阅转换部署。配置文件已经包含完整注释，方便新手学习。
+非要自己折腾 yaml 的，提供本项目相关的 yaml 文件共自行研究：  
+https://github.com/Aethersailor/Custom_OpenClash_Rules/tree/main/cfg/yaml  
+结合本设置方案，效果等同于订阅转换部署。配置文件已经包含完整注释，方便新手学习。  
 
-另外推荐参考 mihomo 官方的配置完整示例：
-<https://github.com/MetaCubeX/mihomo/blob/Meta/docs/config.yaml>
-以及 mihomo 官方文档：
-<https://wiki.metacubex.one/config/>
+另外推荐参考 mihomo 官方的配置完整示例：  
+https://github.com/MetaCubeX/mihomo/blob/Meta/docs/config.yaml  
+以及 mihomo 官方文档：  
+https://wiki.metacubex.one/config/  
 
 > [!TIP]
 > 如过想折腾配置文件，建议直接从 OpenClash 生成的成品 yaml 文件起步，不要在垃圾 yaml 上折腾。
