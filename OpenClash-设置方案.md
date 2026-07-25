@@ -951,8 +951,8 @@ https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/refs/heads
 | Custom_Clash_GFW_Fallback.conf | Custom_Clash_GFW_Fallback.yaml | EN_KEY1：节点订阅 | 极简 GFW 自动故障转移版 |
 | Custom_Clash_Full.conf | Custom_Clash_Full.yaml | EN_KEY1：节点订阅 | 重度分流版 |
 | Custom_Clash_Full_Fallback.conf | Custom_Clash_Full_Fallback.yaml | EN_KEY1：节点订阅 | 重度分流自动故障转移版 |
-| Custom_Clash_8in1.conf | 由 EN_KEY2 在 8 个常规 YAML 中选择 | EN_KEY1：节点订阅；EN_KEY2：配置名称 | 适合经常切换版本；不确定时仍建议直接用单独标准模块 |
-| Custom_Clash_Selfhosted_Provider_Fallback.conf | Custom_Clash_Selfhosted_Provider_Fallback.yaml | EN_KEY1：机场订阅；EN_KEY2：自建节点订阅 | 自建 Provider 优先、机场故障后备 |
+| Custom_Clash_8in1.conf | 由 EN_KEY2 在 8 个<br>常规 YAML 中选择 | EN_KEY1：节点订阅；EN_KEY2：配置名称 | 适合经常切换版本；不确定时仍建议直接用单独标准模块 |
+| Custom_Clash_Selfhosted_<br>Provider_Fallback.conf | Custom_Clash_Selfhosted_<br>Provider_Fallback.yaml | EN_KEY1：机场订阅；EN_KEY2：自建节点订阅 | 自建 Provider 优先、机场故障后备 |
 
 **单独模块**
 
