@@ -1340,11 +1340,11 @@ proxy-providers:
 
 ## 5. ✅ 启动和启动后的动作
 
-### 5.1 更新配置并启动
+### 5.1 启动
 
-点击“配置订阅”页面中的 `“更新配置”` 按钮，OpenClash 即开始更新配置并启动。
+设置好订阅和分流配置后，点击首页“运行状态”中的开关启动插件。
 
-![更新配置按钮](doc/openclash/pics/start.png)
+<img width="818" height="438" alt="image" src="https://github.com/user-attachments/assets/9f9966ab-eedf-48d2-9d1e-3f0500ea1b54" />
 
 ### 5.2 观察运行日志
 
@@ -1352,7 +1352,7 @@ proxy-providers:
 
 出现“OpenClash 启动成功，请等待服务器上线！”后，即表示 OpenClash 已经启动成功。
 
-![启动成功日志](doc/openclash/pics/ok.png)
+<img width="787" height="558" alt="ok" src="https://github.com/user-attachments/assets/09e12deb-c033-42ea-b5b9-3e73b54a2ee0" />
 
 ### 5.3 切换策略组
 
