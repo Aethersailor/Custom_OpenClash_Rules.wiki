@@ -590,12 +590,7 @@ OpenClash 在订阅转换路径中承担的是**参数管理、请求发起、�
 | 希望配置长期固定，不受远程文件变化影响 | **下载 YAML 手工修改并上传** |
 | 自建节点以可通过 HTTP 获取的 Provider 或订阅形式提供，并以机场作为后备 | **自建节点 Provider 覆写模块** |
 | 自建节点需要直接填写 VLESS、Hysteria2、TUIC 等协议参数 | **手工修改 `Custom_Clash_Selfhosted_Manual_Fallback.yaml`** |
-
-> [!TIP]
-> 看不懂上表时，优先选择：
->
-> - 希望手工切换出口：`Custom_Clash`；
-> - 希望自动故障转移：`Custom_Clash_Fallback`。
+| 我是高手我要全自定义配置文件参数 | **下载 YAML 手工修改并上传** |
 
 ---
 
@@ -635,16 +630,22 @@ Custom_Clash_Lite_Fallback.conf
 
 本项目提供 4 种规则规模，每种又分为普通版与 Fallback 版，共计 8 套常规逻辑。
 
-| 分流逻辑 | `.ini` 模板 | YAML 配置 | 单独覆写模块 | 主要特点 | 建议 |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| **标准版** | `Custom_Clash.ini` | `Custom_Clash.yaml` | `Custom_Clash.conf` | 常用业务分流、地区组和维护成本之间较为均衡 | **大多数用户优先选择** |
-| **标准 Fallback 版** | `Custom_Clash_Fallback.ini` | `Custom_Clash_Fallback.yaml` | `Custom_Clash_Fallback.conf` | 标准版规则不变，主要代理组改为按候选顺序自动故障转移 | 希望减少手工切换的用户 |
-| **轻量版** | `Custom_Clash_Lite.ini` | `Custom_Clash_Lite.yaml` | `Custom_Clash_Lite.conf` | 减少独立业务策略组，保留基础代理、直连和常用服务分流 | 低性能设备或偏好简洁的用户 |
-| **轻量 Fallback 版** | `Custom_Clash_Lite_Fallback.ini` | `Custom_Clash_Lite_Fallback.yaml` | `Custom_Clash_Lite_Fallback.conf` | 轻量规则结构 + 自动故障转移 | 希望轻量且无人值守的用户 |
-| **极简 GFW 版** | `Custom_Clash_GFW.ini` | `Custom_Clash_GFW.yaml` | `Custom_Clash_GFW.conf` | 主要匹配 GFW 域名及 Telegram、Facebook、Twitter 等相关 IP，其余流量默认直连 | 只需要最基础代理逻辑的用户 |
-| **极简 GFW Fallback 版** | `Custom_Clash_GFW_Fallback.ini` | `Custom_Clash_GFW_Fallback.yaml` | `Custom_Clash_GFW_Fallback.conf` | 极简规则 + 自动故障转移 | 极简需求且不想手工切换的用户 |
-| **重度分流版** | `Custom_Clash_Full.ini` | `Custom_Clash_Full.yaml` | `Custom_Clash_Full.conf` | 在标准版基础上增加更多业务、国家/地区和节点用途分类 | 节点丰富、需要精确选路的进阶用户 |
-| **重度分流 Fallback 版** | `Custom_Clash_Full_Fallback.ini` | `Custom_Clash_Full_Fallback.yaml` | `Custom_Clash_Full_Fallback.conf` | 重度分流结构 + 自动故障转移 | 需要复杂分流又希望自动切换的用户 |
+| 分流逻辑 | 文件名(不含扩展名) | 主要特点 | 建议 |
+| :-- | :-- | :-- | :-- |
+| 标准版 | `Custom_Clash` | 常用业务分流、地区组和性能开销之间较为均衡 | 大多数用户优先选择 |
+| 标准版 故障转移 | `Custom_Clash_Fallback` | 标准版规则不变，主要代理组改为按候选顺序自动故障转移 | 希望减少手工切换的用户 |
+| 轻量版 | `Custom_Clash_Lite` | 减少独立业务策略组，保留基础代理、直连和常用服务分流 | 低性能设备或偏好简洁的用户 |
+| 轻量版 故障转移 | `Custom_Clash_Lite_Fallback` | 轻量规则结构 + 自动故障转移 | 希望轻量且无人值守的用户 |
+| 极简版 | `Custom_Clash_GFW` | 主要匹配 GFW 域名及 Telegram、Facebook、Twitter 等相关 IP，其余流量默认直连 | 只需要最基础代理逻辑的用户 |
+| 极简版  故障转移 | `Custom_Clash_GFW_Fallback` | 极简规则 + 自动故障转移 | 极简需求且不想手工切换的用户 |
+| 重度分流版 | `Custom_Clash_Full` | 在标准版基础上增加更多业务、国家/地区和节点用途分类 | 节点丰富、需要精确选路的进阶用户 |
+| 重度分流版 故障转移 | `Custom_Clash_Full_Fallback` | 重度分流结构 + 自动故障转移 | 需要复杂分流又希望自动切换的用户 |
+
+> [!TIP]
+> 看不懂上表时，优先选择：
+>
+> - 希望手工切换出口：`Custom_Clash`；
+> - 希望自动故障转移：`Custom_Clash_Fallback`。
 
 四种规则规模可以概括为：标准版覆盖常用业务和六个主要地区组；Lite 版删减细分流媒体与业务组，只保留基础分流；GFW 版只处理 GFW 及相关 IP，未命中流量默认直连；Full 版则在标准版上继续增加 Talkatone、OneDrive、Copilot、PT、PayPal，以及更多国家、地区、家宽和低倍率节点分类。
 
@@ -654,7 +655,6 @@ Custom_Clash_Lite_Fallback.conf
 
 > [!WARNING]
 > `fallback` 只根据健康检查地址判断候选是否可连接，**不能判断节点是否具备 Netflix、ChatGPT、Disney+ 等服务的地区解锁能力**。
->
 > 本节所说的 Fallback 是策略组类型，与 DNS 设置中的 Fallback DNS 没有关系。
 
 **YAML 额外提供的 2 套自建节点逻辑**
