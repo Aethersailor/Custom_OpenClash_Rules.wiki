@@ -781,9 +781,7 @@ OpenClash 根据 LuCI 设置再次覆写
 2. 在“配置文件”卡片中点击`添加配置文件`按钮。
 3. 在弹出的“添加配置文件”窗口中选择 `订阅链接`。
 
-<!-- 截图建议：OpenClash 首页“配置文件”卡片及添加按钮。建议文件名：doc/openclash/pics/config-add-entry.png -->
-
-<!-- 截图建议：“添加配置文件”窗口顶部的“上传文件 / 订阅链接”切换区域。建议文件名：doc/openclash/pics/config-add-subscribe-tab.png -->
+<img width="721" height="987" alt="1" src="https://github.com/user-attachments/assets/2ff0ecad-9ceb-46a8-8d56-e4af89b19080" />
 
 > [!NOTE]
 > 部分旧版 OpenClash 仍可从 `配置订阅` 页面点击“添加”进入订阅编辑页。两种入口最终写入的是同类订阅配置，优先以你当前界面实际显示为准。
@@ -792,7 +790,7 @@ OpenClash 根据 LuCI 设置再次覆写
 
 在 `订阅 URL` 中填写节点订阅地址。单个订阅直接填写一行；多个订阅可每行一个，或按界面提示使用 `|` 分隔。仅在服务商明确要求时修改 User-Agent 或添加 HTTP Header，否则保持 OpenClash 默认值即可。
 
-<!-- 截图建议：填写订阅 URL、User-Agent 和自定义 Header 的区域。建议文件名：doc/openclash/pics/config-subscribe-basic.png -->
+<img width="721" height="987" alt="1" src="https://github.com/user-attachments/assets/b25bde7a-e277-40c5-9e80-05b302582cd9" />
 
 **第三步：启用在线订阅转换**
 
@@ -805,7 +803,7 @@ OpenClash 根据 LuCI 设置再次覆写
 > [!NOTE]
 > `api.asailor.org` 是订阅转换后端地址，不是节点服务，也不提供任何节点。使用其他地址时，也应确认后端为 SubConverter-Extended，并支持本项目模板所需功能。
 
-<!-- 截图建议：高级选项、在线订阅转换开关和 api.asailor.org 后端选择。建议文件名：doc/openclash/pics/config-subconverter-backend.png -->
+<img width="555" height="828" alt="1" src="https://github.com/user-attachments/assets/800126b9-ed1a-442f-9159-e2e97e644c4b" />
 
 **第四步：选择订阅转换模板**
 
@@ -822,7 +820,7 @@ OpenClash 根据 LuCI 设置再次覆写
 | `Custom_Clash_Full.ini` | `Aethersailor 规则 重度分流版 Custom_Clash_Full` |
 | `Custom_Clash_Full_Fallback.ini` | `Aethersailor 规则 重度分流版 故障转移` |
 
-<!-- 截图建议：模板下拉列表中的 4 个 Aethersailor 条目。建议文件名：doc/openclash/pics/config-template-list.png -->
+<img width="555" height="907" alt="1" src="https://github.com/user-attachments/assets/2af1144e-cd4c-49c7-adcf-ac98b7c73c57" />
 
 **第五步：按需设置转换参数**
 
@@ -830,34 +828,31 @@ OpenClash 根据 LuCI 设置再次覆写
 
 这些参数并非只能在首次添加时设置。配置保存后，仍可在 `配置订阅` 页面打开原有订阅的编辑界面，随时切换模板、开关 UDP 或跳过证书验证、修改节点关键词和其他转换参数，然后保存并重新更新配置。一般不需要删除后重新添加订阅。
 
-<!-- 截图建议：既有订阅的编辑入口，以及模板、UDP、跳过证书验证、节点包含/排除关键词等参数。截图时遮挡真实订阅。建议文件名：doc/openclash/pics/config-subscribe-edit-options.png -->
+<img width="553" height="907" alt="1" src="https://github.com/user-attachments/assets/72462785-8b76-4035-9424-f7384a6f7fc6" />
 
-**第六步：保存并设置自动更新**
+**第六步：保存并确认更新成功**
 
-1. 点击窗口下方的 `添加` 或 `保存`；
-2. 进入 OpenClash 的 `配置订阅` 页面；
-3. 检查刚添加的配置是否已经启用；
+1. 输入 `配置名称`；
+1. 点击窗口下方的 `添加配置`，等待进度条走完；
+2. 切换到 OpenClash 运行日志；
+3. 确认订阅转换后端访问成功；
+4. 确认转换后配置下载成功；
+5. 确认转换后配置测试成功；
+6. 确认转换后配置更新成功；
+
+
+<!-- 截图建议：配置订阅列表、自动更新、更新模式和更新时间。建议文件名：doc/openclash/pics/config-subscribe-schedule.png -->
+
+**第七步：设置自动更新时间**
+
+3. 进入 OpenClash 的 `配置订阅` 页面，检查刚添加的配置是否已经启用；
 4. 按需启用自动更新；
 5. 选择定时模式或循环模式，并设置更新时间；
 6. 建议安排在不用网的时间段，例如凌晨；
 7. 点击 `保存配置`。
 
-<!-- 截图建议：配置订阅列表、自动更新、更新模式和更新时间。建议文件名：doc/openclash/pics/config-subscribe-schedule.png -->
-
-**第七步：首次更新并检查结果**
-
-1. 在配置订阅列表中点击该配置的更新按钮，或点击页面下方的 `更新配置`；
-2. 切换到 OpenClash 运行日志；
-3. 确认订阅转换后端访问成功；
-4. 确认转换后配置下载成功；
-5. 确认生成的 YAML 通过配置检查；
-6. 确认 OpenClash 启动成功；
-7. 在控制面板中检查策略组是否与所选模板相符。
-
 > [!CAUTION]
 > 如果生成结果中的策略组与本项目模板明显不同，通常是模板没有正确下载、后端缓存异常、选错模板，或转换后端不兼容。不要在错误结果上继续修改，应先检查转换请求和运行日志。
-
-
 
 ---
 
