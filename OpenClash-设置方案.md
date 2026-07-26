@@ -882,8 +882,6 @@ OpenClash 根据 LuCI 设置再次覆写
 > [!CAUTION]
 > 如果生成结果中的策略组与本项目模板明显不同，通常是模板没有正确下载、后端缓存异常、选错模板，或转换后端不兼容。不要在错误结果上继续修改，应先检查转换请求和运行日志。
 
-***
-
 ---
 
 ### 4.4 使用覆写模块远程调用 YAML
@@ -894,23 +892,42 @@ OpenClash 根据 LuCI 设置再次覆写
 
 执行过程如下：
 
+<details>
 ```text
-OpenClash 下载远程 .conf 覆写模块
+远程覆写模块被下载并保存到
+`/etc/openclash/overwrite/<模块名>`
     ↓
-模块读取 EN_KEY 环境变量
+OpenClash 启动时读取已启用且匹配当前配置的覆写模块
     ↓
-DOWNLOAD_FILE 下载本项目对应 YAML
+读取模块参数，并将 `EN_KEY` 导出为环境变量
     ↓
-自动保存到 /etc/openclash/config/
+`DOWNLOAD_FILE` 检查并下载对应 YAML 至
+`/etc/openclash/config/<配置名>.yaml`
     ↓
-CONFIG_FILE 将该 YAML 设为当前配置
+`CONFIG_FILE` 临时覆写本次启动使用的原始配置路径
     ↓
-SUB_INFO_URL 写入订阅信息地址
+`SUB_INFO_URL` 将订阅信息查询地址关联到该配置
     ↓
-ruby_map_edit 把订阅写入 proxy-providers.*.url
+OpenClash 将原始 YAML 复制为
+`/tmp/<配置名>.yaml`
     ↓
-LuCI 设置继续覆写 YAML，生成实际交给 Mihomo 内核的运行配置
+`yml_change.sh` 根据 LuCI 插件设置修改临时配置
+    ↓
+`yml_rules_change.sh` 处理规则、策略组及相关设置
+    ↓
+执行覆写模块的 `[Overwrite]` / `[YAML]` 阶段
+    ↓
+`ruby_map_edit` 将 `EN_KEY` 写入临时配置中的
+`proxy-providers.*.url`
+    ↓
+规范化 proxy-provider 与 rule-provider 的本地缓存路径
+    ↓
+将处理后的临时配置保存为
+`/etc/openclash/<配置名>.yaml`
+    ↓
+Mihomo 加载该运行配置
 ```
+</details>
 
 与订阅转换方式相比，覆写模块不会把节点订阅提交给第三方后端。YAML 中的 `proxy-providers` 会由 Mihomo/OpenClash 直接拉取节点来源，但规则版本和节点处理方式主要由远程 YAML 决定，不能像订阅转换那样在既有订阅编辑界面中随时调整模板、UDP、跳过证书验证或节点关键词筛选。
 
@@ -928,22 +945,6 @@ LuCI 设置继续覆写 YAML，生成实际交给 Mihomo 内核的运行配置
 #### 4.4.2 `overwrite/yaml` 目录下 10 个模块的区别
 
 所有模块位于：
-
-```text
-https://github.com/Aethersailor/Custom_OpenClash_Rules/tree/main/overwrite/yaml
-```
-
-推荐使用的远程地址前缀：
-
-```text
-https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@refs/heads/main/overwrite/yaml/
-```
-
-将模块文件名接在前缀后即可，例如：
-
-```text
-https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@refs/heads/main/overwrite/yaml/Custom_Clash.conf
-```
 
 <details>
 <summary><strong>展开查看 10 个模块的完整 testingcf 地址</strong></summary>
