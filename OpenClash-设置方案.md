@@ -892,42 +892,40 @@ OpenClash 根据 LuCI 设置再次覆写
 
 执行过程如下：
 
+```{=html}
 <details>
-```text
-远程覆写模块被下载并保存到
-`/etc/openclash/overwrite/<模块名>`
-    ↓
-OpenClash 启动时读取已启用且匹配当前配置的覆写模块
-    ↓
-读取模块参数，并将 `EN_KEY` 导出为环境变量
-    ↓
-`DOWNLOAD_FILE` 检查并下载对应 YAML 至
-`/etc/openclash/config/<配置名>.yaml`
-    ↓
-`CONFIG_FILE` 临时覆写本次启动使用的原始配置路径
-    ↓
-`SUB_INFO_URL` 将订阅信息查询地址关联到该配置
-    ↓
-OpenClash 将原始 YAML 复制为
-`/tmp/<配置名>.yaml`
-    ↓
-`yml_change.sh` 根据 LuCI 插件设置修改临时配置
-    ↓
-`yml_rules_change.sh` 处理规则、策略组及相关设置
-    ↓
-执行覆写模块的 `[Overwrite]` / `[YAML]` 阶段
-    ↓
-`ruby_map_edit` 将 `EN_KEY` 写入临时配置中的
-`proxy-providers.*.url`
-    ↓
-规范化 proxy-provider 与 rule-provider 的本地缓存路径
-    ↓
-将处理后的临时配置保存为
-`/etc/openclash/<配置名>.yaml`
-    ↓
-Mihomo 加载该运行配置
 ```
+```{=html}
+<summary>
+```
+查看覆写模块生成配置流程
+```{=html}
+</summary>
+```
+``` mermaid
+flowchart TD
+    A[远程覆写模块被下载并保存到<br>/etc/openclash/overwrite/&lt;模块名&gt;]
+    B[OpenClash 启动时读取已启用且匹配当前配置的覆写模块]
+    C[读取模块参数，并将 EN_KEY 导出为环境变量]
+    D[DOWNLOAD_FILE 检查并下载对应 YAML 至<br>/etc/openclash/config/&lt;配置名&gt;.yaml]
+    E[CONFIG_FILE 临时覆写本次启动使用的原始配置路径]
+    F[SUB_INFO_URL 将订阅信息查询地址关联到该配置]
+    G[OpenClash 将原始 YAML 复制为<br>/tmp/&lt;配置名&gt;.yaml]
+    H[yml_change.sh 根据 LuCI 插件设置修改临时配置]
+    I[yml_rules_change.sh 处理规则、策略组及相关设置]
+    J[执行覆写模块的 [Overwrite] / [YAML] 阶段]
+    K[ruby_map_edit 将 EN_KEY 写入临时配置中的<br>proxy-providers.*.url]
+    L[规范化 proxy-provider 与 rule-provider 的本地缓存路径]
+    M[将处理后的临时配置保存为<br>/etc/openclash/&lt;配置名&gt;.yaml]
+    N[Mihomo 加载该运行配置]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J --> K --> L --> M --> N
+```
+
+```{=html}
 </details>
+```
+
 
 与订阅转换方式相比，覆写模块不会把节点订阅提交给第三方后端。YAML 中的 `proxy-providers` 会由 Mihomo/OpenClash 直接拉取节点来源，但规则版本和节点处理方式主要由远程 YAML 决定，不能像订阅转换那样在既有订阅编辑界面中随时调整模板、UDP、跳过证书验证或节点关键词筛选。
 
