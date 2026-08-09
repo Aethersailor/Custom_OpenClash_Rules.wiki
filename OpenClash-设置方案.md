@@ -132,7 +132,7 @@
 
 以维护者所在城市为例，电信和联通线路的 DNS 延迟都很低：高峰时段约为 1～2 毫秒，白天可稳定在 1 毫秒左右。此时使用 DNS 插件很可能产生负优化。
 
-<img width="1098" height="438" alt="pingdns" src="https://github.com/user-attachments/assets/8c23476e-d357-49e4-ada7-ff48ad1f827f" />
+<img width="1098" alt="pingdns" src="https://github.com/user-attachments/assets/8c23476e-d357-49e4-ada7-ff48ad1f827f" />
 
 维护者与运营商 DNS 位于同一城市，因此延迟表现较好。如果用户与运营商 DNS 不在同一城市，延迟可能更高，但通常仍优于第三方 DNS。
 
@@ -252,11 +252,11 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 
 首先确保你的 WAN 口设置中 **启用** 了 `自动获取 DNS 服务器`，这样才能获取到运营商下发的 IPv4 DNS。
 
-<img width="564" height="803" alt="wan1" src="https://github.com/user-attachments/assets/b215b723-41d7-4d54-9462-e96c2084b6da" />
+<img width="564" alt="wan1" src="https://github.com/user-attachments/assets/b215b723-41d7-4d54-9462-e96c2084b6da" />
 
 然后在 OpenWrt 首页检查是否已取得运营商下发的 DNS。如果计划使用其他第三方 DNS，可以跳过此步骤。
 
-<img width="651" height="377" alt="templates" src="https://github.com/user-attachments/assets/859c7ed7-81da-48a2-8665-0550c68a24a6" />
+<img width="651" alt="templates" src="https://github.com/user-attachments/assets/859c7ed7-81da-48a2-8665-0550c68a24a6" />
 
 ### 1.2 关闭 DNS 重定向功能
 
@@ -267,7 +267,7 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 
 某些固件中可能没有这个选项，忽略该步骤即可。
 
-<img width="718" height="563" alt="Redirect" src="https://github.com/user-attachments/assets/3e11aeef-299a-474c-b775-429817a7ff87" />
+<img width="718" alt="Redirect" src="https://github.com/user-attachments/assets/3e11aeef-299a-474c-b775-429817a7ff87" />
 
 ### 1.3 确保 OpenWrt 可以正常访问 GitHub 或加速 CDN
 
@@ -280,7 +280,7 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 3. 推荐选择 **testingcf**。该 CDN 是 jsDelivr 的 Cloudflare 线路，也可以根据实际网络情况尝试其他选项。
 4. 点击页面下方的 `应用配置`，使设置生效。
 
-<img width="756" height="791" alt="0" src="https://github.com/user-attachments/assets/6d164843-d282-4253-939f-754fb3200e48" />
+<img width="756" alt="0" src="https://github.com/user-attachments/assets/6d164843-d282-4253-939f-754fb3200e48" />
 
 **准备工作完成，开始设置 OpenClash。**
 
@@ -313,7 +313,7 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 
 如果页面中仍有「使用 Meta 内核」切换选项，说明 OpenClash 版本过旧，请先将插件更新到最新版本。
 
-<img width="850" height="1183" alt="1" src="https://github.com/user-attachments/assets/c5a59b94-5efa-48ac-b1d6-79e233e9fa80" />
+<img width="850" alt="1" src="https://github.com/user-attachments/assets/c5a59b94-5efa-48ac-b1d6-79e233e9fa80" />
 
 ### 2.2 流量控制
 
@@ -321,13 +321,13 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 
 启用后，GeoSite 数据库中分类为 `CN` 的域名，且解析 IP 位于“中国大陆 IP 段”范围内的流量，将不进入内核。
 
-<img width="971" height="909" alt="2" src="https://github.com/user-attachments/assets/dbb56e62-a458-4dbd-b77a-bfabe77136b7" />
+<img width="971" alt="2" src="https://github.com/user-attachments/assets/dbb56e62-a458-4dbd-b77a-bfabe77136b7" />
 
 如果个别站点或应用需要例外处理，可以在本页的相关黑名单中按域名添加规则。修改后，请保存设置并重启 OpenClash。
 
 添加黑名单的域名和 IP 将不受“绕过策略”的影响，进入内核遵循规则的控制。
 
-<img width="508" height="153" alt="blacklist-ipv4" src="https://github.com/user-attachments/assets/b5e1ad6e-ce05-4f9c-ae21-9fb70deabbbc" />
+<img width="508" alt="blacklist-ipv4" src="https://github.com/user-attachments/assets/b5e1ad6e-ce05-4f9c-ae21-9fb70deabbbc" />
 
 ### 2.3 DNS 设置
 
@@ -344,7 +344,7 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 > [!NOTE]
 > 截图可能滞后于当前 OpenClash 界面，请以选项名称和本文文字说明为准。
 
-<img width="937" height="595" alt="3" src="https://github.com/user-attachments/assets/88b2b1c5-3e74-4594-a8ac-9a48a5c40741" />
+<img width="937" alt="3" src="https://github.com/user-attachments/assets/88b2b1c5-3e74-4594-a8ac-9a48a5c40741" />
 
 ### 2.4 流媒体增强（可选）
 
@@ -360,11 +360,11 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 4. 可选：在「解锁节点」筛选中填写可用于解锁的节点关键词，进一步缩小范围。
 5. 其余选项保持图示默认值。设置完成后，点击页面下方的 `保存配置`。
 
-<img width="773" height="898" alt="unlock-media" src="https://github.com/user-attachments/assets/7b63e5d8-fa44-4d7a-b3ae-487b893a2ddf" />
+<img width="773" alt="unlock-media" src="https://github.com/user-attachments/assets/7b63e5d8-fa44-4d7a-b3ae-487b893a2ddf" />
 
 OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用的出站路径。
 
-<img width="1252" height="234" alt="stream" src="https://github.com/user-attachments/assets/532f1f15-bf6b-4ed1-b583-720c52fb3add" />
+<img width="1252" alt="stream" src="https://github.com/user-attachments/assets/532f1f15-bf6b-4ed1-b583-720c52fb3add" />
 
 ### 2.5 IPv6 设置
 
@@ -379,7 +379,7 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 >
 > 如果使用的「第三方远端服务」不支持 IPv6 出站，或 OpenWrt 未启用 IPv6，请**禁用** `IPv6 流量代理` 和 `允许 IPv6 类型 DNS 解析`。
 
-<img width="941" height="1000" alt="4" src="https://github.com/user-attachments/assets/7d5b45e6-d5b7-4fc9-a9a3-5d7e5c419008" />
+<img width="941" alt="4" src="https://github.com/user-attachments/assets/7d5b45e6-d5b7-4fc9-a9a3-5d7e5c419008" />
 
 如果个别站点或应用在 IPv6 环境下需要例外处理，可以在本页的相关黑名单或白名单中按域名添加规则。修改后，请保存设置并重启 OpenClash。
 
@@ -398,7 +398,7 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 
 设置完成后，点击页面下方的 `保存设置`，再依次点击四个 `检查并更新` 按钮。可以在 OpenClash 的 `运行日志` 页面查看结果，并确认 OpenWrt 能否正常访问 GitHub 或此前设置的 CDN，例如 testingcf.jsdelivr.net。
 
-<img width="1055" height="1253" alt="5" src="https://github.com/user-attachments/assets/e4db1679-986e-46fe-a467-cc398166d5a0" />
+<img width="1055" alt="5" src="https://github.com/user-attachments/assets/e4db1679-986e-46fe-a467-cc398166d5a0" />
 
 ### 2.7 白名单订阅
 
@@ -413,7 +413,7 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 
 设置完成后，点击页面下方的 `保存设置`，再点击 `检查并更新`。可以在 OpenClash 的 `运行日志` 页面查看结果，并确认 OpenWrt 能否正常访问 GitHub 或此前设置的 CDN，例如 testingcf。
 
-<img width="1059" height="513" alt="6" src="https://github.com/user-attachments/assets/58959c28-f664-4e9e-b9b4-42a2a24c7077" />
+<img width="1059" alt="6" src="https://github.com/user-attachments/assets/58959c28-f664-4e9e-b9b4-42a2a24c7077" />
 
 ### 2.8 版本更新
 
@@ -424,7 +424,7 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 如需使用新功能，可以选择更新频率较高的 `dev` 版本，同时需要接受频繁升级和偶发 Bug。根据项目维护者的经验，`dev` 版本极少出现 Bug。
 
 
-<img width="1372" height="746" alt="core" src="https://github.com/user-attachments/assets/9dc68af2-646a-4d92-8242-c76a8171c547" />
+<img width="1372" alt="core" src="https://github.com/user-attachments/assets/9dc68af2-646a-4d92-8242-c76a8171c547" />
 
 
 **至此，OpenClash 中的常规设置已完成。**
@@ -474,7 +474,7 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 
 旁路由用户请参考上述第二种设置，并根据实际需要选择 DNS 服务器。
 
-<img width="1187" height="1187" alt="7" src="https://github.com/user-attachments/assets/526800ab-d167-41b0-a3ab-997b930ebbba" />
+<img width="1187" alt="7" src="https://github.com/user-attachments/assets/526800ab-d167-41b0-a3ab-997b930ebbba" />
 
 在本方案中，NameServer 仅负责以下域名的 DNS 解析：
 
@@ -496,11 +496,11 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 
 设置完成后，点击页面下方的 `保存配置`。
 
-<img width="992" height="524" alt="dns1" src="https://github.com/user-attachments/assets/3072da1d-af67-4eed-93b7-fa047e1e2169" />
+<img width="992" alt="dns1" src="https://github.com/user-attachments/assets/3072da1d-af67-4eed-93b7-fa047e1e2169" />
 
-<img width="412" height="569" alt="dns2" src="https://github.com/user-attachments/assets/4201296a-c1b2-4e75-80cb-a6eca419042b" />
+<img width="412" alt="dns2" src="https://github.com/user-attachments/assets/4201296a-c1b2-4e75-80cb-a6eca419042b" />
 
-<img width="611" height="307" alt="dns3" src="https://github.com/user-attachments/assets/c6760b2f-a134-4f1d-afa5-1827307e343d" />
+<img width="611" alt="dns3" src="https://github.com/user-attachments/assets/c6760b2f-a134-4f1d-afa5-1827307e343d" />
 
 
 ### 3.3 Meta 设置
@@ -508,7 +508,7 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 按照图示设置红框中的选项。
 务必启用 `启用 GeoIP Dat 版数据库`。
 
-<img width="899" height="1154" alt="8" src="https://github.com/user-attachments/assets/336f9ce5-d209-4822-9524-364eb2d6f578" />
+<img width="899" alt="8" src="https://github.com/user-attachments/assets/336f9ce5-d209-4822-9524-364eb2d6f578" />
 
 <a id="smart-settings"></a>
 
@@ -524,17 +524,17 @@ OpenClash 启动后，可在 `运行日志` 中查看探测结果与最终选用
 
 如无特殊需求，请按照图示使用插件作者提供的模型。如需自行收集训练数据，可以启用对应选项；本文不再展开。
 
-<img width="773" height="882" alt="smart" src="https://github.com/user-attachments/assets/91429185-7f0d-4798-a726-2e3ccbd48653" />
+<img width="773" alt="smart" src="https://github.com/user-attachments/assets/91429185-7f0d-4798-a726-2e3ccbd48653" />
 
 ### 3.5 规则设置
 
 如无特殊需求，按照图中所示进行设置。
 
-<img width="793" height="436" alt="bt" src="https://github.com/user-attachments/assets/cbfb6a0d-91e0-42fc-8aa4-8b0568a31176" />
+<img width="793" alt="bt" src="https://github.com/user-attachments/assets/cbfb6a0d-91e0-42fc-8aa4-8b0568a31176" />
 
 启用下方的「自定义规则」后会显示文本框，可以在其中添加附加规则。具体格式请参考文本框内的注释。
 
-<img width="993" height="1139" alt="custom_rules" src="https://github.com/user-attachments/assets/e1f03307-af75-483f-8cf2-9756da371400" />
+<img width="993" alt="custom_rules" src="https://github.com/user-attachments/assets/e1f03307-af75-483f-8cf2-9756da371400" />
 
 如果下载设备是 NAS 等独立设备，建议在此处通过自定义规则，使该设备的全部流量直连。
 
@@ -793,7 +793,7 @@ OpenClash 根据 LuCI 设置再次覆写
 2. 在「配置文件」卡片中点击 `添加配置文件`。
 3. 在弹出的「添加配置文件」窗口中选择 `订阅链接`。
 
-<img width="721" height="987" alt="1" src="https://github.com/user-attachments/assets/2ff0ecad-9ceb-46a8-8d56-e4af89b19080" />
+<img width="721" alt="1" src="https://github.com/user-attachments/assets/2ff0ecad-9ceb-46a8-8d56-e4af89b19080" />
 
 > [!NOTE]
 > 部分旧版 OpenClash 仍可从 `配置订阅` 页面点击「添加」，进入订阅编辑页。两种入口最终写入同类订阅配置，请以当前界面实际显示为准。
@@ -804,7 +804,7 @@ OpenClash 根据 LuCI 设置再次覆写
 
 在 `订阅 URL` 中填写节点订阅地址。单个订阅直接填写一行；多个订阅可每行一个，或按界面提示使用 `|` 分隔。仅在服务商明确要求时修改 User-Agent 或添加 HTTP Header，否则保持 OpenClash 默认值即可。
 
-<img width="721" height="987" alt="1" src="https://github.com/user-attachments/assets/b25bde7a-e277-40c5-9e80-05b302582cd9" />
+<img width="721" alt="1" src="https://github.com/user-attachments/assets/b25bde7a-e277-40c5-9e80-05b302582cd9" />
 
 ***
 
@@ -819,7 +819,7 @@ OpenClash 根据 LuCI 设置再次覆写
 > [!NOTE]
 > `api.asailor.org` 是订阅转换后端地址，不是节点服务，也不提供任何节点。使用其他地址时，也应确认后端为 SubConverter-Extended，并支持本项目模板所需功能。
 
-<img width="555" height="828" alt="1" src="https://github.com/user-attachments/assets/800126b9-ed1a-442f-9159-e2e97e644c4b" />
+<img width="555" alt="1" src="https://github.com/user-attachments/assets/800126b9-ed1a-442f-9159-e2e97e644c4b" />
 
 ***
 
@@ -838,7 +838,7 @@ OpenClash 根据 LuCI 设置再次覆写
 | `Custom_Clash_Full.ini` | `Aethersailor 规则 重度分流版 Custom_Clash_Full` |
 | `Custom_Clash_Full_Fallback.ini` | `Aethersailor 规则 重度分流版 故障转移` |
 
-<img width="555" height="907" alt="1" src="https://github.com/user-attachments/assets/2af1144e-cd4c-49c7-adcf-ac98b7c73c57" />
+<img width="555" alt="1" src="https://github.com/user-attachments/assets/2af1144e-cd4c-49c7-adcf-ac98b7c73c57" />
 
 ***
 
@@ -848,7 +848,7 @@ OpenClash 根据 LuCI 设置再次覆写
 
 这些参数并非只能在首次添加时设置。配置保存后，仍可在 `配置订阅` 页面打开原有订阅的编辑界面，随时切换模板、开关 UDP 或跳过证书验证、修改节点关键词和其他转换参数，然后保存并重新更新配置。一般不需要删除后重新添加订阅。
 
-<img width="553" height="907" alt="1" src="https://github.com/user-attachments/assets/72462785-8b76-4035-9424-f7384a6f7fc6" />
+<img width="553" alt="1" src="https://github.com/user-attachments/assets/72462785-8b76-4035-9424-f7384a6f7fc6" />
 
 ***
 
@@ -862,7 +862,7 @@ OpenClash 根据 LuCI 设置再次覆写
 6. 确认转换后配置测试成功。
 7. 确认转换后配置更新成功。
 
-<img width="728" height="1033" alt="1" src="https://github.com/user-attachments/assets/d39c8855-e22c-4c73-ae32-e0507a864368" />
+<img width="728" alt="1" src="https://github.com/user-attachments/assets/d39c8855-e22c-4c73-ae32-e0507a864368" />
 
 ***
 
@@ -875,7 +875,7 @@ OpenClash 根据 LuCI 设置再次覆写
 5. 点击 `保存配置`。
 6. 在顶部导航栏选择并切换刚才更新的配置，观察运行日志，确认配置启动成功。
 
-<img width="785" height="1008" alt="1" src="https://github.com/user-attachments/assets/01f2be03-e36e-4b63-b198-b2e198aeba15" />
+<img width="785" alt="1" src="https://github.com/user-attachments/assets/01f2be03-e36e-4b63-b198-b2e198aeba15" />
 
 > [!CAUTION]
 > 如果生成结果中的策略组与本项目模板明显不同，通常是模板没有正确下载、后端缓存异常、选错模板，或转换后端不兼容。不要在错误结果上继续修改，应先检查转换请求和运行日志。
@@ -1044,7 +1044,7 @@ EN_KEY2=https://example.com/selfhost-provider
 9. 在 `订阅 URL` 中填写对应 `.conf` 的 testingcf 远程地址。
 10. 按需设置模块更新时间。
 
-<img width="871" height="960" alt="1" src="https://github.com/user-attachments/assets/c9a5b34d-e8f1-48e9-8934-1726669b08d8" />
+<img width="871" alt="1" src="https://github.com/user-attachments/assets/c9a5b34d-e8f1-48e9-8934-1726669b08d8" />
 
 > [!NOTE]
 > 希望自动跟随本项目更新时，可设置每日或每周在不用网时更新；希望长期固定当前逻辑时，应关闭自动更新，或自行托管固定版本的模块和 YAML。远程 YAML 更新不会合并本地修改，而是直接覆盖同名文件。
@@ -1077,7 +1077,7 @@ EN_KEY2=https://example.com/selfhost-provider
 | `EN_KEY1` | 机场订阅链接 |
 | `EN_KEY2` | 自建节点 HTTP Provider/订阅链接 |
 
-<img width="871" height="960" alt="1" src="https://github.com/user-attachments/assets/4bd848a9-5f3d-4c59-bc5c-c383827df4bd" />
+<img width="871" alt="1" src="https://github.com/user-attachments/assets/4bd848a9-5f3d-4c59-bc5c-c383827df4bd" />
 
 旧版 OpenClash 如果只提供单行参数输入框，则使用分号连接：
 
@@ -1098,7 +1098,7 @@ EN_KEY1=https://example.com/subscription;EN_KEY2=Custom_Clash_Fallback
 4. 打开运行日志检查执行结果。
 5. 确认模块已下载 YAML、写入订阅并触发 OpenClash 重启。
 
-<img width="929" height="959" alt="1" src="https://github.com/user-attachments/assets/0488cae2-670e-448d-ab5a-71d7142a5546" />
+<img width="929" alt="1" src="https://github.com/user-attachments/assets/0488cae2-670e-448d-ab5a-71d7142a5546" />
 
 首次执行后，应确认 `.conf` 下载成功、目标 YAML 已写入 `/etc/openclash/config/`、环境变量进入正确的 Provider、当前配置已切换到目标 YAML，并且 Provider 更新、配置检查和 OpenClash 启动均无错误。
 
@@ -1182,7 +1182,7 @@ Mihomo 直接拉取 Provider 并运行
 3. 点击 GitHub 文件页面右上角的下载原始文件按钮，或进入 `Raw` 页面后保存；
 4. 保持原始 `.yaml` 扩展名。
 
-<img width="844" height="279" alt="image" src="https://github.com/user-attachments/assets/22fc8396-40fa-4857-ba4c-e60411acfd4e" />
+<img width="844" alt="image" src="https://github.com/user-attachments/assets/22fc8396-40fa-4857-ba4c-e60411acfd4e" />
 
 > [!WARNING]
 > 不要把 GitHub 网页本身另存为 `.yaml`。必须下载原始文件，否则保存的可能是 HTML 页面，OpenClash 无法解析。
@@ -1197,7 +1197,7 @@ Mihomo 直接拉取 Provider 并运行
 6. 返回首页，点击开关启动 OpenClash。
 7. 查看运行日志，确认 OpenClash 启动正常。
 
-<img width="1250" height="959" alt="1" src="https://github.com/user-attachments/assets/26a91dab-97a6-45ad-bb5d-8dfa58aa8355" />
+<img width="1250" alt="1" src="https://github.com/user-attachments/assets/26a91dab-97a6-45ad-bb5d-8dfa58aa8355" />
 
 **填写普通 YAML 的订阅链接**
 
@@ -1320,7 +1320,7 @@ proxy-providers:
 
 完成订阅和分流配置后，点击首页「运行状态」中的开关启动插件。
 
-<img width="818" height="438" alt="image" src="https://github.com/user-attachments/assets/9f9966ab-eedf-48d2-9d1e-3f0500ea1b54" />
+<img width="818" alt="image" src="https://github.com/user-attachments/assets/9f9966ab-eedf-48d2-9d1e-3f0500ea1b54" />
 
 ### 5.2 观察运行日志
 
@@ -1328,7 +1328,7 @@ proxy-providers:
 
 日志中出现「OpenClash 启动成功，请等待服务器上线！」后，表示 OpenClash 已成功启动。
 
-<img width="787" height="558" alt="ok" src="https://github.com/user-attachments/assets/09e12deb-c033-42ea-b5b9-3e73b54a2ee0" />
+<img width="787" alt="ok" src="https://github.com/user-attachments/assets/09e12deb-c033-42ea-b5b9-3e73b54a2ee0" />
 
 ### 5.3 切换策略组
 
@@ -1336,7 +1336,7 @@ proxy-providers:
 
 OpenClash 内置多款控制面板，可以根据使用习惯选择；新手可以先使用 Zashboard。
 
-<img width="1012" height="904" alt="db1" src="https://github.com/user-attachments/assets/968cabfd-575e-455c-93ec-c1ceaa635415" />
+<img width="1012" alt="db1" src="https://github.com/user-attachments/assets/968cabfd-575e-455c-93ec-c1ceaa635415" />
 
 在控制面板中可以根据个人喜好与实际出站配置，调整各策略组的默认出站项。
 
@@ -1351,7 +1351,7 @@ OpenClash 内置多款控制面板，可以根据使用习惯选择；新手可�
 
 如果差异较大，通常表示模板或规则未正确拉取，或缓存尚未更新。请先排除网络问题，确保后端能够访问远程模板。
 
-<img width="1393" height="1246" alt="db2" src="https://github.com/user-attachments/assets/f47addd5-c819-4be7-b5ad-35a1a6572b47" />
+<img width="1393" alt="db2" src="https://github.com/user-attachments/assets/f47addd5-c819-4be7-b5ad-35a1a6572b47" />
 
 **至此，OpenClash 的完整设置已经完成。日常使用中通常不需要频繁维护，并会根据你的设置定期更新上游规则；插件、规则源或网络环境发生变化后，仍建议检查运行日志与更新结果。**
 
@@ -1370,7 +1370,7 @@ OpenClash 内置多款控制面板，可以根据使用习惯选择；新手可�
 
 正常情况下，页面上方应显示当前出站的 IPv4 和 IPv6 地址（或仅 IPv4）；页面下方不应显示本地网络或运营商 DNS 服务器条目。
 
-<img width="1495" height="1110" alt="ipleak" src="https://github.com/user-attachments/assets/ec4b8999-3195-4a5e-a5bd-c51ab4fbbd37" />
+<img width="1495" alt="ipleak" src="https://github.com/user-attachments/assets/ec4b8999-3195-4a5e-a5bd-c51ab4fbbd37" />
 
 DNS 泄漏检测请以 `https://ipleak.net/` 和 `https://browserleaks.com/dns` 的结果为准。
 
@@ -1389,7 +1389,7 @@ DNS 泄漏检测请以 `https://ipleak.net/` 和 `https://browserleaks.com/dns` 
 
 网页中的「Address」项目应显示当前第三方远端服务出站的 IPv4 和 IPv6 地址。两个地址均显示时，表明 IPv4 和 IPv6 出站都在正常工作。
 
-<img width="1178" height="822" alt="test66" src="https://github.com/user-attachments/assets/543c1ad9-f43c-4803-bd40-aa8f827f710a" />
+<img width="1178" alt="test66" src="https://github.com/user-attachments/assets/543c1ad9-f43c-4803-bd40-aa8f827f710a" />
 
 分别访问 test-ipv6 测试网站的镜像站点和原站点：
 
@@ -1399,7 +1399,7 @@ DNS 泄漏检测请以 `https://ipleak.net/` 和 `https://browserleaks.com/dns` 
 
 访问镜像站点时，检测页面应显示宽带的 IPv4 和 IPv6 地址，以及本地运营商名称（如 CHINA UNICOM），并以 10/10 的评分通过测试。
 
-<img width="939" height="554" alt="ipv61" src="https://github.com/user-attachments/assets/aed346b9-0a5a-49b0-b5a0-f597fd1d0d6d" />
+<img width="939" alt="ipv61" src="https://github.com/user-attachments/assets/aed346b9-0a5a-49b0-b5a0-f597fd1d0d6d" />
 
 #### 2. 远端站点测试
 
@@ -1407,7 +1407,7 @@ DNS 泄漏检测请以 `https://ipleak.net/` 和 `https://browserleaks.com/dns` 
 
 启用 OpenClash 后，访问远端站点时，检测页面应显示当前第三方远端服务出站的 IPv4 和 IPv6 地址，以及对应的网络运营商信息，并以 10/10 的评分通过测试。
 
-<img width="930" height="554" alt="ipv62" src="https://github.com/user-attachments/assets/5eadf958-c947-486c-b3b6-e07c49bae790" />
+<img width="930" alt="ipv62" src="https://github.com/user-attachments/assets/5eadf958-c947-486c-b3b6-e07c49bae790" />
 
 如果以上两个网站测试均通过，说明 IPv6 分流已达到本方案的预期结果。
 
