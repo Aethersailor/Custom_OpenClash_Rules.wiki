@@ -408,7 +408,7 @@ OpenClash 启动后，可在「运行日志」中查看探测结果与最终选�
 
 如需使用新功能，可以选择更新频率较高的 `dev` 版本；使用前应接受频繁升级和偶发 Bug，并保留可回退版本。
 
-<img width="1372" alt="core" src="https://github.com/user-attachments/assets/9dc68af2-646a-4d92-8242-c76a8171c547" />
+<img width="1388" alt="core" src="https://github.com/user-attachments/assets/d604dac8-52f9-473f-85aa-130bf8b4c895" />
 
 **至此，OpenClash 中的常规设置已完成。**
 
