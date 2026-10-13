@@ -304,9 +304,9 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 
 按照图示设置。建议启用「实验性：绕过指定区域 IP」，并选择「绕过中国大陆」，以减少直连流量进入内核造成的性能损耗。
 
-启用后，GeoSite 数据库中分类为 `cn` 的域名，且解析 IP 位于「中国大陆 IP 段」范围内的流量，将不进入内核。
+启用后，对应数据源中的 `CN` 分类域名将返回真实 IP 并绕过内核直连访问，以此提升国内访问性能。  
 
-<img width="971" alt="2" src="https://github.com/user-attachments/assets/dbb56e62-a458-4dbd-b77a-bfabe77136b7" />
+<img width="1006" alt="2" src="hhttps://github.com/user-attachments/assets/0505727d-ba3e-4bff-99bf-3ba1143744a0" />
 
 如果个别站点或应用需要例外处理，可以在本页的相关黑名单中按域名添加规则。修改后，请保存设置并重启 OpenClash。
 
