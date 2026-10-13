@@ -364,7 +364,7 @@ OpenClash 启动后，可在「运行日志」中查看探测结果与最终选�
 >
 > 如果使用的第三方远端服务不支持 IPv6 出站，或 OpenWrt 未启用 IPv6，请**禁用**「IPv6 流量代理」和「允许 IPv6 类型 DNS 解析」。
 
-<img width="941" alt="4" src="https://github.com/user-attachments/assets/7d5b45e6-d5b7-4fc9-a9a3-5d7e5c419008" />
+<img width="983" alt="4" src="https://github.com/user-attachments/assets/69f296b3-8ea1-46bb-96be-7caf84b1aef8" />
 
 如果个别站点或应用在 IPv6 环境下需要例外处理，可以在本页的相关黑名单或白名单中按域名添加规则。修改后，请保存设置并重启 OpenClash。
 
