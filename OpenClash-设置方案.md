@@ -298,7 +298,7 @@ OpenWrt 作为主路由和旁路由时的设置差异，会在相关步骤中说
 
 如果页面中仍有「使用 Meta 内核」切换选项，说明 OpenClash 版本过旧，请先将插件更新到最新版本。
 
-<img width="850" alt="1" src="https://github.com/user-attachments/assets/c5a59b94-5efa-48ac-b1d6-79e233e9fa80" />
+<img width="918" alt="1" src="https://github.com/user-attachments/assets/5b9da2b3-74a6-48f4-8161-b60219cd04eb" />
 
 ### 2.2 流量控制
 
