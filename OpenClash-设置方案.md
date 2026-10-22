@@ -158,6 +158,8 @@ MosDNS、SmartDNS 和 AdGuard Home 本身都是优秀的 DNS 工具，但多个�
 
 此外，请勿过度依赖乐观缓存。Fake-IP 模式下叠加其他前置缓存插件可能引入更多问题；路由器上的缓存效果也未必优于浏览器和操作系统自带的 DNS 缓存。
 
+如需按设备查看 DNS 查询记录或使用 DNS 广告过滤，可选阅读 [AdGuard Home 设置方案](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/AdGuard-Home-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)。该方案保留本文的 dnsmasq / OpenClash 解析链路，并说明乐观缓存、Fake-IP 持久化与切换模式后的缓存处理；它不是提高解析速度的必需组件。
+
 > [!WARNING]
 > **如果认为 1 ms 的解析时间差异会明显影响使用体验，需要同时评估多插件叠加带来的其他副作用。**
 

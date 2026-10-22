@@ -77,6 +77,12 @@
 
 列出可作为补充或替代方案的相关项目。使用前请阅读对应项目自己的文档和许可。
 
+## 广告过滤（可选）
+
+### [AdGuard Home 设置方案](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/AdGuard-Home-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)
+
+从 LuCI 安装开始，完成 AGH 向导、缓存与日志设置、中文地区过滤列表，以及 LAN TCP/UDP DNS 劫持。方案可独立使用，也可作为 OpenClash 的可选过滤前端；同时说明乐观缓存与 Fake-IP 持久化的配套要求和取舍。
+
 ## 历史归档
 
 归档页面仅用于说明历史背景，不代表当前能力，也不建议按旧页面部署。
