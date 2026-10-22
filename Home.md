@@ -69,6 +69,10 @@
 
 包括本地传统 subconverter、固件扩容和 Tailscale 子网互通等独立教程。执行命令前，先核对每节的适用环境和风险说明。
 
+#### [AdGuard Home 设置方案](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/AdGuard-Home-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)
+
+从 LuCI 安装开始，完成 AGH 向导、缓存与日志设置、中文地区过滤列表，以及 LAN TCP/UDP DNS 劫持。方案可独立使用，也可作为 OpenClash 的可选过滤前端；同时说明乐观缓存与 Fake-IP 持久化的配套要求和取舍。
+
 ### [关于「旁路由」的一些吐槽](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B3%E4%BA%8E%E2%80%9C%E6%97%81%E8%B7%AF%E7%94%B1%E2%80%9D%E7%9A%84%E4%B8%80%E4%BA%9B%E5%90%90%E6%A7%BD)
 
 说明本文所称「旁路由」的网络结构、维护成本和常见故障边界，以及本项目为何以主路由环境为文档基准。
@@ -76,12 +80,6 @@
 ### [其他推荐项目](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B6%E4%BB%96%E6%8E%A8%E8%8D%90%E9%A1%B9%E7%9B%AE)
 
 列出可作为补充或替代方案的相关项目。使用前请阅读对应项目自己的文档和许可。
-
-## 广告过滤（可选）
-
-### [AdGuard Home 设置方案](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/AdGuard-Home-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)
-
-从 LuCI 安装开始，完成 AGH 向导、缓存与日志设置、中文地区过滤列表，以及 LAN TCP/UDP DNS 劫持。方案可独立使用，也可作为 OpenClash 的可选过滤前端；同时说明乐观缓存与 Fake-IP 持久化的配套要求和取舍。
 
 ## 历史归档
 
